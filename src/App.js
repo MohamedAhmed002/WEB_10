@@ -1,0 +1,27 @@
+import "./App.css";
+import './components/style.css';
+import NavBar from './components/NavBar';
+import {Banner} from './components/Banner';
+import {Skills} from './components/Skills';
+import { Projects } from './components/Projects';
+import { ProjectCard } from './components/ProjectCard';
+import { Contact } from './components/Contact';
+import { Newsletter } from './components/Newsletter';
+import "bootstrap/dist/css/bootstrap.min.css";
+
+
+function App() {
+  return (
+    <div className="App">
+      <NavBar />
+      <Banner />
+      <Skills />
+      <Projects />
+      <ProjectCard />
+      <Contact />
+      <Newsletter />
+    </div>
+  );
+}
+
+export default App;
